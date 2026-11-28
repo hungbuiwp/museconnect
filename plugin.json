@@ -1,0 +1,20 @@
+{
+  "name": "museconnect",
+  "displayName": "MuseConnect",
+  "version": "2.0.0",
+  "description": "Antigravity plugin bridging Antigravity to muse.ai via headless Playwright (CLI, local HTTP daemon, multi-account parallel slots, V2 full product workflow, and optional WordPress/WooCommerce REST publishing).",
+  "author": {
+    "name": "hungbuiwp",
+    "url": "https://github.com/hungbuiwp"
+  },
+  "homepage": "https://github.com/hungbuiwp/museconnect",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hungbuiwp/museconnect.git"
+  },
+  "suggestedPrompts": [
+    "@muse-img Tạo ảnh không gian thực tế chuẩn 1:1 từ ảnh gốc sản phẩm và lưu WebP",
+    "@muse-content Viết bài chuẩn SEO kèm ảnh minh họa qua MuseConnect và trả JSON đăng WordPress",
+    "Chạy batch MuseConnect song song cho danh sách sản phẩm và xuất bảng QA đối chiếu"
+  ]
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.exe
+*.spec
+*.log
+.env
+muse-output/
+.museconnect/
+.DS_Store
+Thumbs.db
